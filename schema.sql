@@ -1,0 +1,1 @@
+CREATE TABLE profiles (id UUID PRIMARY KEY DEFAULT uuid_generate_v4(), username TEXT UNIQUE, total_score INTEGER DEFAULT 0); CREATE TABLE game_sessions (id UUID PRIMARY KEY, user_id UUID REFERENCES profiles(id), score INTEGER, created_at TIMESTAMP WITH TIME ZONE DEFAULT NOW());
